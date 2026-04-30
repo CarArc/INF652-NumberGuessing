@@ -28,8 +28,8 @@ GUESSES=0
 while true; do
   read GUESS
 
-  # Validate integer
-  if ! [[ $GUESS =~ ^-?[0-9]+$ ]]; then
+  # Validate integer (positive integers only)
+  if ! [[ $GUESS =~ ^[0-9]+$ ]]; then
     echo "That is not an integer, guess again:"
     continue
   fi
